@@ -1,0 +1,10 @@
+{
+  "name": "anamnesis-reference-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ARC — reference consumer of the Anamnesis Protocol. Proves cross-product portability; not a product.",
+  "scripts": {
+    "dev": "echo 'Day 3 — Next.js app not scaffolded yet. See PROGRESS.md.' && exit 0"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,13 @@
+.env*
+*.key
+*.pem
+wallet.json
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+.DS_Store
+*.log
+coverage/
